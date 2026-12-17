@@ -1,0 +1,2 @@
+rvc_model/*.pth filter=lfs diff=lfs merge=lfs -text
+rvc_model/*.index filter=lfs diff=lfs merge=lfs -text

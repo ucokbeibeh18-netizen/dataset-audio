@@ -1,0 +1,8 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+mama_ghufron_speaker.pt
+pretrained/
+pretrained_models/
+test_output.wav
