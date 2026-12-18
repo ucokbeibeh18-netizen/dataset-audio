@@ -1,8 +1,8 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.5.1+cpu
 torchaudio==2.5.1+cpu
-infer-rvc-python==1.3.1
 transformers==4.49.0
+faiss-cpu==1.10.0
 huggingface-hub<1.0
 accelerate<2
 gradio>=5.29,<6
